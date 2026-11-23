@@ -61,12 +61,12 @@ Lately I've been going deeper into **data mining and machine learning**, especia
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile/stats-dark.svg"/>
-    <img src="./profile/stats-light.svg" alt="GitHub stats" height="170"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RayhanAurelia/RayhanAurelia/main/profile/stats-dark.svg"/>
+    <img src="https://raw.githubusercontent.com/RayhanAurelia/RayhanAurelia/main/profile/stats-light.svg" alt="GitHub stats" height="170"/>
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile/top-langs-dark.svg"/>
-    <img src="./profile/top-langs-light.svg" alt="Top languages" height="170"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RayhanAurelia/RayhanAurelia/main/profile/top-langs-dark.svg"/>
+    <img src="https://raw.githubusercontent.com/RayhanAurelia/RayhanAurelia/main/profile/top-langs-light.svg" alt="Top languages" height="170"/>
   </picture>
 </p>
 
